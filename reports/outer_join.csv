@@ -1,0 +1,10 @@
+id,name,department,salary,city,head,budget,_merge
+5.0,Karthik,Finance,90000.0,Mumbai,Kumar,250000,both
+2.0,Priya,HR,64000.0,Chennai,Lakshmi,150000,both
+8.0,Anitha,HR,48000.0,Mumbai,Lakshmi,150000,both
+3.0,Rahul,IT,60000.0,Bangalore,Vijay,400000,both
+4.0,Divya,IT,75000.0,Chennai,Vijay,400000,both
+7.0,Suresh,IT,68000.0,Chennai,Vijay,400000,both
+,,Marketing,,,Deepa,180000,right_only
+1.0,Arun,Sales,64000.0,Chennai,Ramesh,200000,both
+6.0,Meena,Sales,52000.0,Bangalore,Ramesh,200000,both

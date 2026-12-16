@@ -1,0 +1,9 @@
+id,name,department,salary,city,head,budget
+1,Arun,Sales,64000,Chennai,Ramesh,200000
+2,Priya,HR,64000,Chennai,Lakshmi,150000
+3,Rahul,IT,60000,Bangalore,Vijay,400000
+4,Divya,IT,75000,Chennai,Vijay,400000
+5,Karthik,Finance,90000,Mumbai,Kumar,250000
+6,Meena,Sales,52000,Bangalore,Ramesh,200000
+7,Suresh,IT,68000,Chennai,Vijay,400000
+8,Anitha,HR,48000,Mumbai,Lakshmi,150000
