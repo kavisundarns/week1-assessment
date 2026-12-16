@@ -1,0 +1,41 @@
+﻿Rows loaded: 8
+
+--- Bonus Function ---
+Default bonus: 5000.0
+Bonus with extras: 8000.0
+Capped bonus: 5500
+
+--- OOP and Inheritance ---
+Name: Arun, Salary: 30000
+Annual Salary: 360000
+Name: Karthik, Salary: 90000, Team Size: 5
+Manager Annual Salary: 1080000
+
+--- List Comprehension ---
+Above 50000: ['Rahul', 'Divya', 'Karthik', 'Meena', 'Suresh']
+
+--- 10% Salary Raise ---
+Arun : 33000.0
+Priya : 49500.0
+Rahul : 66000.0
+Divya : 82500.0
+Karthik : 99000.0
+Meena : 57200.0
+Suresh : 74800.0
+Anitha : 52800.0
+
+--- Filter ---
+Chennai: ['Arun', 'Priya', 'Divya', 'Suresh']
+
+--- Continue and Break ---
+Skipping zero salary
+Arun 30000
+Priya 45000
+Rahul 60000
+Divya 75000
+Karthik 90000
+Stopping at: Karthik
+
+--- Exception Handling ---
+Error: Invalid salary: -500
+Transaction finished
