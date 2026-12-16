@@ -1,0 +1,5 @@
+department,headcount,average_salary,maximum_salary
+Finance,1,90000.0,90000
+HR,2,56000.0,64000
+IT,3,67666.67,75000
+Sales,2,58000.0,64000
