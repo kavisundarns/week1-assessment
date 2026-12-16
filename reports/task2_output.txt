@@ -1,0 +1,29 @@
+﻿--- Environment Setup ---
+API key loaded: True
+
+--- CSV to JSON ---
+employees.json created successfully
+
+--- High Earners ---
+Rows read: 8 | High earners: 5
+Rahul - 60000
+Divya - 75000
+Karthik - 90000
+Meena - 52000
+Suresh - 68000
+
+--- REST API ---
+Status Code: 200
+1 - Leanne Graham - Sincere@april.biz
+2 - Ervin Howell - Shanna@melissa.tv
+3 - Clementine Bauch - Nathan@yesenia.net
+
+--- Nested JSON ---
+First user city: Gwenborough
+First user company: Romaguera-Crona
+users.json created successfully
+
+--- 404 Error Handling ---
+/users/9999 -> 404 Not found
+
+API transaction finished
